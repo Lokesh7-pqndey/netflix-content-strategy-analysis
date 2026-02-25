@@ -1,6 +1,6 @@
 # 🎬 Netflix Content Strategy Analysis
 
-![Netflix](netflix_banner.png)
+![download](https://user-images.githubusercontent.com/103982094/209927060-8c7923cd-1c36-40ac-a7a6-c16ff7f9192f.png)
 
 ## 📌 Project Overview
 
